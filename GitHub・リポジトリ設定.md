@@ -1,4 +1,4 @@
-## 用意するリポジトリ（1種類）
+## 用意するリポジトリ（1つ）
 - [primal](https://github.com/sakataku1991/primal)
 
 
