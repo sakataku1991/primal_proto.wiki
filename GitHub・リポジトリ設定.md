@@ -1,3 +1,7 @@
+## 用意するリポジトリ（1種類）
+- [primal](https://github.com/sakataku1991/primal)
+
+
 ## 用意する環境（3種類）
 - ローカル環境（`local`）
     - 開発メンバー個人個人の作業環境
