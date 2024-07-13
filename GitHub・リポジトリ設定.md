@@ -17,7 +17,7 @@
         - `compose-production.yml`
 
 
-## Dockerの開発環境・ディレクトリ構成
+## Docker開発環境・ディレクトリ構成
 - [Docker開発環境](https://github.com/sakataku1991/primal/wiki/Docker%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83)
 - [ディレクトリ構成](https://github.com/sakataku1991/primal/wiki/%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%A7%8B%E6%88%90)
 
